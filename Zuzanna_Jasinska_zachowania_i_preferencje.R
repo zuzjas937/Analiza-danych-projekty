@@ -42,11 +42,12 @@ print(test_chi_kwadrat$p.value)
 
 
 
-### Wniosek statystyczny 
+### Wniosek statystyczny
 
 # Hipoteza_0 zakłada, że nie ma związku między aktywnością fizyczną a jakością snu. Hipoteza alternatywna zakłada,
-# że związek między tymi cechami istnieje. p-value naszego badania jest równe ok. alfa = 0,929. Alfa>0,05, nie mamy podstaw do odrzucenia
-# Hipotezy_0, na korzyść Hipotezy alternatywnej. Wniosek jest jeden: nie istnieje zależność między aktywnością fizyczną a jakością snu.
+# że związek między tymi cechami istnieje. p-value w naszym badaniu wynosi ok. 0,929. Ponieważ p-value > 0,05,
+# nie mamy podstaw do odrzucenia Hipotezy_0. Wniosek: na poziomie istotności 0,05 nie ma podstaw, aby stwierdzić
+# zależność między aktywnością fizyczną a jakością snu.
 
 ### Wizualizacja zadania
 
