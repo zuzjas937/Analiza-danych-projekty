@@ -77,7 +77,7 @@ summary(model)
 ### - wiek, aktywność, BMI i niepalenie są współczynnikami istotnymi statystycznie.
 
 
-### Współczynnik R^2=0,54, stąd model tłumaczy 54% zmienności w wynikach wydajności. Model dopasowuje się do danych niewiele lepiej niż "średnio".
+### Współczynnik R^2=0,54, stąd model tłumaczy 54% zmienności w poziomie cholesterolu. Model dopasowuje się do danych niewiele lepiej niż "średnio".
 
 
 #Ad 3)  sprawdź, czy występują problemy z multicollinearity (oblicz VIF) oraz jakie są reszty modelu
@@ -209,9 +209,9 @@ corrplot(cor(zmienne_ilosciowe), method = "color", addCoef.col = "black",
 #Korelacja między wiekiem a BMI wynosi -0,16. Sens logiczny: wraz z wiekiem BMI spada, jednak ta korelacja jest niska - te zmienne są prawie niezależne
 #korelacja między aktywnością a BMI wynosi 0,12. Sens logiczny: wraz ze wzrostem aktywności BMI rośnie. Ta korelacja jest jednak bardzo niska - zmienne są niezależne
 
-# Gdy korelacja wynosi mieści się w przedziale +-[0; 0,3], korelacja jest na tyle niska, że można uznać zmienne za niezależne.
-# Zmienne na siebie w rzeczywistości nie wpływają.
-# Korelacje między dwiema takimi samymi zmiennymi, naturalnie są równe 1.
+# Gdy współczynnik korelacji mieści się w przedziale [-0,3; 0,3], zależność liniowa między zmiennymi jest uznawana za słabą, lub nawet bardzo słabą.
+# Nie musi to jednak oznaczać pełnej niezależności statystycznej.
+# Korelacje między dwiema takimi samymi zmiennymi, są równe 1.
 
 
 
